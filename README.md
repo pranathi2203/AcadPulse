@@ -1,12 +1,12 @@
 # 🎓 AcadPulse — Student Academic Tracker
 
 <p align="center">
-  A simple platform to manage academic performance, attendance and marks.
+  A personal platform to manage academic performance, attendance, marks and progress.
 </p>
 
 <p align="center">
   <a href="https://acadpulse.netlify.app/">🌐 Live Website</a> •
-  <a href="https://github.com/pranathi2203/AcadPulse">📂 GitHub</a>
+  <a href="https://github.com/pranathi2203/AcadPulse">📂 GitHub Repository</a>
 </p>
 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -17,15 +17,19 @@
 
 ---
 
-## ✨ Features
+## ✨ About
 
-- Personal student dashboard
+AcadPulse is a web-based Student Academic Tracker that helps students organize their academic records and monitor their performance throughout the semester.
+
+## 🚀 Features
+
+- Personal academic dashboard
 - Student profile management
 - Subject-wise attendance tracking
 - Marks and assessment management
 - CGPA and SGPA tracking
-- Academic performance analytics
-- Customizable settings
+- Performance analytics with charts
+- Customizable academic settings
 - Individual student accounts
 - Secure cloud data storage
 
@@ -41,45 +45,18 @@
 - Supabase
 - PostgreSQL
 
-## 🚀 Getting Started
+## 📸 Screenshots
 
-**1. Clone the repository**
+Explore the application:
 
-```bash
-git clone https://github.com/pranathi2203/AcadPulse.git
-```
-
-**2. Open the project**
-
-```bash
-cd AcadPulse
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Create a `.env` file**
-
-```env
-VITE_SUPABASE_URL=your_supabase_url
-VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
-```
-
-**5. Start the development server**
-
-```bash
-npm run dev
-```
+**[Visit AcadPulse →](https://acadpulse.netlify.app/)**
 
 ## 🔐 Security
 
 - Individual student authentication
 - Row Level Security (RLS)
 - Protected academic records
-- Environment variables for configuration
+- Secure environment configuration
 
 ## 👩‍💻 Developer
 
